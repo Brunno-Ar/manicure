@@ -54,7 +54,36 @@ footer{text-align:center;color:var(--muted);font-size:.86rem;padding:10px 18px 1
 .sticky div{color:#fff;line-height:1.15}.sticky small{display:block;color:#ffc7dd;font-size:.75rem;font-weight:700}.sticky b{font-size:1.25rem;white-space:nowrap}
 .sticky a{flex:1;background:var(--pink);color:#fff;text-align:center;text-decoration:none;font-weight:950;padding:15px 10px;border-radius:13px;white-space:nowrap}
 @media(min-width:760px){.hero-in{grid-template-columns:1.05fr .95fr;align-items:center;padding-top:56px;padding-bottom:64px}.pains{grid-template-columns:repeat(3,1fr)}.split{grid-template-columns:1fr 1fr}.plans{grid-template-columns:1fr 1fr;align-items:stretch}.beforeafter{grid-template-columns:1fr 1fr;padding:34px}.guarantee{grid-template-columns:150px 1fr}.carousel figure{flex-basis:300px}.sticky{display:none}footer{padding-bottom:44px}.final{max-width:1120px;margin-left:auto;margin-right:auto}}
-@media(max-width:420px){.top span{display:none}.trust div{font-size:.78rem;padding:10px 4px}.stack{min-height:390px}.price{font-size:2.35rem}}
+/* Correção mobile 22/12: nada cortado no celular */
+html,body{max-width:100%;overflow-x:clip}
+*,*::before,*::after{min-width:0}
+img{height:auto}
+.hero-photo img,.pain img{object-fit:cover;object-position:center}
+.pain img{aspect-ratio:4/3}
+.beforeafter img,.carousel img,.stack img{object-fit:contain}
+h1,h2,h3,p,li,summary{overflow-wrap:break-word}
+.price,.price-chip b,.sticky b{white-space:nowrap}
+@media(max-width:759px){
+.top{padding:10px 14px;gap:10px}.top b{font-size:.95rem;overflow:hidden;text-overflow:ellipsis}.top a{flex:0 0 auto;padding:8px 12px;font-size:.85rem}
+.hero-in,section{padding-left:16px;padding-right:16px}
+.eyebrow{max-width:100%;white-space:normal;text-align:center}
+h1{font-size:clamp(2.15rem,10.5vw,2.8rem)}
+.cta{padding:17px 14px;font-size:1.05rem;line-height:1.25}
+.price-chip{left:10px;right:10px;bottom:10px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price-chip small{flex:0 0 100%}
+.trust{gap:8px}.trust div{padding:11px 4px}
+.stack{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;min-height:0;align-items:start}
+.stack img{position:static;width:100%;transform:none!important}
+.carousel{scroll-padding-left:2px;padding-left:2px;padding-right:2px}
+.carousel figure{flex:0 0 min(86%,320px)}
+.beforeafter,.guarantee,.plan{padding:20px 16px}
+.final{margin-left:16px;margin-right:16px;padding:28px 18px}
+.sticky{left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom))}
+.sticky a{min-width:0;padding-left:8px;padding-right:8px}
+footer{padding-bottom:calc(112px + env(safe-area-inset-bottom))}
+}
+@media(max-width:420px){.top span{display:none}.trust div{font-size:.78rem;padding:10px 4px}.price{font-size:2.35rem}}
+@media(max-width:360px){.top b{font-size:.88rem}.top a{font-size:.8rem;padding:8px 10px}.trust{grid-template-columns:repeat(3,minmax(0,1fr))}.sticky b{font-size:1.1rem}.sticky a{font-size:.92rem}}
 </style></head><body>
 <header class="top"><b>💅 Manicure na Mala</b><span>Pix ou cartão · acesso imediato</span><a href="#planos">Ver planos</a></header>
 
